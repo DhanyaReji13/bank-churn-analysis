@@ -1,0 +1,10 @@
+*.db
+*.json
+generate_data.py
+build_notebooks.py
+run_sql.py
+run_eda.py
+run_model.py
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
